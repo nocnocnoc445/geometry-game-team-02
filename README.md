@@ -1,13 +1,14 @@
 # Geometry Game
 
-An object-oriented geometry game written in Python.
+An object-oriented geometry game developed in Python.
 
 ## Project description
 
-The game calculates distances between points, rectangle
-areas and checks whether a point is inside a rectangle.
+The application calculates distances between points,
+rectangle areas and determines whether a point is
+located inside a rectangle.
 
-A graphical interface will be added using Python Turtle.
+A graphical user interface will be added using Python Turtle.
 
 ## Technologies
 
@@ -22,11 +23,11 @@ A graphical interface will be added using Python Turtle.
 
 Clone the repository:
 
-    git clone https://github.com/nocnocnoc445/geometry-game.git
+    git clone git@github.com:nocnocnoc445/geometry-game-team-02.git
 
 Open the project directory:
 
-    cd geometry-game
+    cd geometry-game-team-02
 
 Create a virtual environment:
 
@@ -44,7 +45,7 @@ Install dependencies:
 
     python main.py
 
-## Run tests
+## Run automated tests
 
     python -m unittest discover -s tests -v
 
@@ -52,6 +53,24 @@ Install dependencies:
 
 Under development.
 
-## Author
+## Development Team
 
-Aaron Lomp
+Team 02
+
+| Name | GitHub username |
+|---|---|
+| Aaron Lomp | nocnocnoc445 |
+| Ragnar Ratasepp | ragnarratasepp-web |
+| Steven Arak | stevenarak10-dotcom |
+
+## Development Workflow
+
+1. Create a GitHub Issue.
+2. Assign a developer.
+3. Create a feature branch.
+4. Implement the functionality.
+5. Test the changes.
+6. Create a Pull Request.
+7. Perform Code Review.
+8. Verify CI results.
+9. Merge into main.
