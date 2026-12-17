@@ -1,12 +1,9 @@
-from geometry import Point, Rectangle
+from game_ui import RectangleGameUI
 
 
 def main():
-    point = Point(3, 4)
-    rectangle = Rectangle(Point(0, 0), Point(5, 6))
-    print(point.distance(0, 0))
-    print(point.falls_in_rectangle((0, 0), (5, 6)))
-    print(rectangle.area())
+    game = RectangleGameUI()
+    game.run()
 
 
 if __name__ == "__main__":
